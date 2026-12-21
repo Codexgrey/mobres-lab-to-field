@@ -1,0 +1,16 @@
+<section id="measures" style="gap: 30px;">
+  <h2>Appendix B: how the numbers were measured</h2>
+  <div class="gl" style="row-gap: 26px;">
+    <p class="gl-item"><span class="gl-term">Accuracy</span> · share of photos whose top guess is the exact right class (of 38)</p>
+    <p class="gl-item"><span class="gl-term">Bootstrap 95% CI</span> · re-draw the test photos at random 2,000 times, recompute accuracy, keep the middle 95% of results</p>
+    <p class="gl-item"><span class="gl-term">Paired gain vs B0</span> · same bootstrap, but both models scored on the same re-drawn photos, so the difference is measured directly</p>
+    <p class="gl-item"><span class="gl-term">Top-5 accuracy</span> · the right class is anywhere in the model's five most likely answers</p>
+    <p class="gl-item"><span class="gl-term">Macro-F1</span> · F1 (balance of precision and recall) per class, averaged so rare classes count equally</p>
+    <p class="gl-item"><span class="gl-term">Crop / disease accuracy</span> · add up the 38 class probabilities by crop, or by disease, and take the biggest</p>
+    <p class="gl-item"><span class="gl-term">Background test</span> · 3,000 lab leaves cut out with their mask and pasted on black, random texture, or other leaves</p>
+    <p class="gl-item"><span class="gl-term">Attention on leaf</span> · share of the Grad-CAM heat map that falls inside the leaf mask, on 500 lab photos</p>
+    <p class="gl-item"><span class="gl-term">Field test vs all field</span> · PlantDoc's 236-photo test split, and all 2,562 PlantDoc photos for a larger, steadier estimate</p>
+    <p class="gl-item"><span class="gl-term">Chance level</span> · 2.6% for 38 balanced classes; 50% for healthy versus diseased</p>
+  </div>
+  <aside>For questions about method. The confidence intervals come from bootstrapping the test set, so they reflect how many test photos I had, not differences between training runs. The paired comparison is the right test for "is V1b better than B0", because both models are scored on exactly the same photos.</aside>
+</section>

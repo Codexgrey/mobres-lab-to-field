@@ -1,0 +1,12 @@
+<section id="limits">
+  <h2>What this does not show</h2>
+  <ul style="font-size: 30px;">
+    <li><b>Still far from usable:</b> one in four field photos right is a large gain, not a working field tool.</li>
+    <li><b>One training run per model:</b> each main model was trained once (seed 42); differences of a few points could be noise. The headline gaps are larger than the confidence intervals.</li>
+    <li><b>Small field test:</b> 236 test photos, 28 of the 38 classes. Intervals are wide.</li>
+    <li><b>Short schedule:</b> 8 epochs instead of 40, batch 32 instead of 16, mixed precision. The baseline still matched the paper in the lab.</li>
+    <li><b>Mask quality:</b> masks come from PlantVillage's own segmented images and are usable for 95% of leaves; edges are not perfect.</li>
+    <li><b>Grad-CAM is a rough tool:</b> leaf share is a summary, not proof of what the model "understands".</li>
+  </ul>
+  <aside>Present these before anyone asks. The biggest one is that each main model was trained once, so I cannot put an error bar on the training itself, only on the test sampling. The improvement is large enough that I am confident it is real, but small differences between variants should be read with care.</aside>
+</section>

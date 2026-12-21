@@ -1,0 +1,11 @@
+<section id="gap">
+  <h2>RQ1: on field photos, 99% becomes 11%</h2>
+  <div class="chart" style="flex: 1; justify-content: center;">
+    <div class="bar"><p class="bar-label">Lab photos</p><div class="track"><div class="fill-lab" style="width: 99.4%;"></div></div><p class="bar-val lab">99.4%</p></div>
+    <div class="bar"><p class="bar-label">Field photos, exact class</p><div class="track"><div class="fill-field" style="width: 11.4%;"></div></div><p class="bar-val field">11.4%</p></div>
+    <div class="bar"><p class="bar-label">Field, right crop</p><div class="track"><div class="fill-grey" style="width: 27.5%;"></div></div><p class="bar-val">27.5%</p></div>
+    <div class="bar"><p class="bar-label">Field, healthy or not</p><div class="track"><div class="fill-grey" style="width: 70.3%;"></div></div><p class="bar-val">70.3%</p></div>
+  </div>
+  <p style="font-size: 28px;">Baseline B0 on the PlantDoc test set (236 photos): 11.4%, 95% CI 7.6 to 15.7. The authors' released checkpoint: 14.0% (9.7 to 18.6). Guessing would give 2.6%.</p>
+  <aside>Same model, same classes, real photos. Exact-class accuracy falls from 99.4% to 11.4%. The confidence interval is wide because the test set has only 236 photos, but even its top end is far below the lab number. The released checkpoint is no better within error. The model gets the crop right only about a quarter of the time. Healthy versus diseased is 70%, but that is a two-way question, so it is less impressive than it sounds.</aside>
+</section>

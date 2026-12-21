@@ -1,0 +1,20 @@
+<section id="plan" style="gap: 36px;">
+  <h2>What this project adds to the paper</h2>
+  <div class="row" style="flex: 1; gap: 48px; align-items: stretch;">
+    <div class="card" style="flex: 0.8; background: #E9EEF5; gap: 20px;">
+      <h3 class="lab">What the paper did</h3>
+      <p style="font-size: 26px;">Built Mob-Res and trained and tested it on lab photos only: 99.47%.</p>
+      <p style="font-size: 26px;">Its cross-dataset check went from one lab dataset to another.</p>
+      <p style="font-size: 26px;">It showed heat maps, but did not measure where the model looks.</p>
+    </div>
+    <div class="col" style="flex: 1.6; justify-content: center; gap: 34px;">
+      <h3 class="fix">What I added</h3>
+      <div class="step"><p class="step-n">1</p><p style="font-size: 28px;"><b>Reproduce</b> the 99.47% myself, so I start from a trusted baseline (B0).</p></div>
+      <div class="step"><p class="step-n">2</p><p style="font-size: 28px;"><b>Test on real field photos</b> (PlantDoc), which the paper never did. RQ1</p></div>
+      <div class="step"><p class="step-n">3</p><p style="font-size: 28px;"><b>Diagnose why it fails:</b> swap only the background, and measure Grad-CAM attention on the leaf. RQ2</p></div>
+      <div class="step"><p class="step-n">4</p><p style="font-size: 28px;"><b>Fix it:</b> train with background swapping (V1b), test plain augmentation as a control (V1a), and add a few field photos (FT). RQ3</p></div>
+      <div class="step"><p class="step-n">5</p><p style="font-size: 28px;"><b>Partial answers:</b> add crop and disease outputs (V2) to see if "tomato, diseased" is still useful. RQ4</p></div>
+    </div>
+  </div>
+  <aside>This is the slide that says what is new. The paper only ever tested on lab photos. I did five things on top of it. First I reproduced its number so I know my baseline is fair. Then I tested it on real field photos, which is the setting the paper pitches it for. Then I found out why it fails, using a controlled background test. Then I tried fixes, one ingredient at a time. Finally I asked whether partial answers, like the crop name, are still useful when the exact disease is wrong. Each step answers one research question.</aside>
+</section>

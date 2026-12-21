@@ -1,0 +1,22 @@
+<section id="glossary" style="gap: 32px;">
+  <h2>Before I begin: abbreviations</h2>
+  <div class="gl">
+    <p class="gl-item"><span class="gl-term">Mob-Res</span> · the paper's model: a MobileNetV2 path plus a Residual-block path, joined together</p>
+    <p class="gl-item"><span class="gl-term">B0, V1a, V1b, V2</span> · names of my models: B = Baseline (the paper's recipe), V = Variant (an improvement I tried)</p>
+    <p class="gl-item"><span class="gl-term">CNN</span> · Convolutional Neural Network, the standard type of neural network for images</p>
+    <p class="gl-item"><span class="gl-term">FT</span> · Fine-Tuning: continuing to train an already trained model on new photos</p>
+    <p class="gl-item"><span class="gl-term">MobileNetV2</span> · MobileNet version 2, a small CNN from Google designed to run on phones</p>
+    <p class="gl-item"><span class="gl-term">CI</span> · Confidence Interval: "95% CI 7.6 to 15.7" means the true accuracy very likely lies in that range</p>
+    <p class="gl-item"><span class="gl-term">ImageNet</span> · a general dataset of 1.2 million everyday photos, used to pre-train MobileNetV2</p>
+    <p class="gl-item"><span class="gl-term">Grad-CAM</span> · Gradient-weighted Class Activation Mapping: a heat map of the pixels that drove a prediction</p>
+    <p class="gl-item"><span class="gl-term">RQ1 to RQ4</span> · Research Questions 1 to 4 of this project</p>
+    <p class="gl-item"><span class="gl-term">Top-5</span> · the right answer is among the model's five most likely guesses</p>
+    <p class="gl-item"><span class="gl-term">PV, PD</span> · PlantVillage (lab photos) and PlantDoc (field photos), the two datasets</p>
+    <p class="gl-item"><span class="gl-term">1e-3, 1e-4</span> · learning rates 0.001 and 0.0001: how big each training step is</p>
+    <p class="gl-item"><span class="gl-term">3.5 M</span> · 3.5 million parameters (the numbers the network learns)</p>
+    <p class="gl-item"><span class="gl-term">GPU, T4</span> · Graphics Processing Unit; I trained on an NVIDIA T4 in Google Colab (cloud notebooks)</p>
+    <p class="gl-item"><span class="gl-term">CMPE545</span> · this course: Introduction to AI, Artificial Neural Networks and Deep Learning</p>
+    <p class="gl-item"><span class="gl-term">Sci Rep, doi</span> · Scientific Reports (the journal); Digital Object Identifier (the paper's permanent link)</p>
+  </div>
+  <aside>Before the content, here are the short forms you will see on the slides. The most important are the model names. B0 is the baseline: the paper's model trained the paper's way. Every V is a variant, one change I tried on top of it. CI is a confidence interval, the range the true accuracy most likely falls in given how many test photos I had. Grad-CAM is a heat map showing where the model looked. The next slide explains the key terms in plain words.</aside>
+</section>

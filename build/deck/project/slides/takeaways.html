@@ -1,0 +1,11 @@
+<section id="takeaways" style="gap: 36px;">
+  <h2>Take-aways</h2>
+  <div class="row" style="gap: 40px; margin-top: 40px;">
+    <div class="card"><p class="kicker">Reproduced</p><p class="mid lab">99.5%</p><p style="font-size: 30px;">The paper's lab accuracy holds with its own model, split and recipe.</p></div>
+    <div class="card"><p class="kicker">Diagnosed</p><p class="mid field">11%</p><p style="font-size: 30px;">On field photos it fails, and changing only the background halves its accuracy: it leans on the lab board.</p></div>
+    <div class="card"><p class="kicker">Improved</p><p class="mid fix">25% / 47%</p><p style="font-size: 30px;">Background swapping doubles field accuracy with no field data; adding field photos on top reaches 47%.</p></div>
+  </div>
+  <p style="font-size: 34px; margin-top: auto;">A 99% lab score says little about the field. Test on a second dataset, check for shortcuts, then fix the cause.</p>
+  <p style="font-size: 26px; color: #555;">Project repository: github.com/Codexgrey/mobres-lab-to-field</p>
+  <aside>Three numbers to remember. 99.5: the paper's claim reproduces in the lab. 11: the same model on real field photos, and the background test shows why. 25 and 47: background swapping alone more than doubles field accuracy, and with field photos on top it reaches 47. The general lesson is about evaluation: a near-perfect score on one dataset tells you little until you test it somewhere else and check what the model is actually using. The code, notebooks and results are all in the repository shown at the bottom.</aside>
+</section>

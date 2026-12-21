@@ -1,0 +1,12 @@
+<section id="bgtest" style="gap: 28px;">
+  <h2>RQ2: change only the background, accuracy collapses</h2>
+  <img src="/_blob/ef405df03e0ba7fed2bd1033cdedeb07" alt="One strawberry leaf with leaf scorch shown on four backgrounds: the original lab board, black, random texture, and other leaves" style="width: 897px; height: 260px; object-fit: contain;">
+  <div class="chart" style="flex: 1; justify-content: center; gap: 18px;">
+    <div class="bar"><p class="bar-label">Original lab board</p><div class="track"><div class="fill-lab" style="width: 99.5%;"></div></div><p class="bar-val lab">99.5%</p></div>
+    <div class="bar"><p class="bar-label">Black</p><div class="track"><div class="fill-field" style="width: 46.6%;"></div></div><p class="bar-val field">46.6%</p></div>
+    <div class="bar"><p class="bar-label">Random texture</p><div class="track"><div class="fill-field" style="width: 40.8%;"></div></div><p class="bar-val field">40.8%</p></div>
+    <div class="bar"><p class="bar-label">Other leaves (clutter)</p><div class="track"><div class="fill-field" style="width: 64.9%;"></div></div><p class="bar-val field">64.9%</p></div>
+  </div>
+  <p class="note">3,000 lab leaves cut out with their mask and pasted on a new background; the leaf pixels are identical. Baseline B0. The released checkpoint behaves the same way: 99.1%, 38.8%, 47.0%, 59.1%.</p>
+  <aside>This is the key diagnostic. Nothing about the leaf changes, only what is behind it, and accuracy drops by half. So a large part of what the model learned is the PlantVillage photo setup, not the disease. This is a controlled test, so it isolates the background as a cause, which the field photos alone cannot do.</aside>
+</section>

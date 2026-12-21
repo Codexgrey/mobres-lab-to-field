@@ -1,0 +1,11 @@
+<section id="res-field" style="gap: 32px;">
+  <h2>Result: field accuracy more than doubles</h2>
+  <div class="legend"><p class="chip chip-lab">Baseline B0</p><p class="chip chip-fix">Background swap V1b</p><p class="note" style="align-self: center;">PlantDoc test, 236 field photos, never used in training</p></div>
+  <div class="chart" style="flex: 1; justify-content: center; gap: 26px;">
+    <div class="bar"><p class="bar-label">Exact class (of 38)</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 11.4%;"></div></div><p class="bar-val lab">11.4%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 24.6%;"></div></div><p class="bar-val fix">24.6%</p></div></div></div>
+    <div class="bar"><p class="bar-label">Right class in top 5</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 37.7%;"></div></div><p class="bar-val lab">37.7%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 62.3%;"></div></div><p class="bar-val fix">62.3%</p></div></div></div>
+    <div class="bar"><p class="bar-label">Right crop</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 27.5%;"></div></div><p class="bar-val lab">27.5%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 54.2%;"></div></div><p class="bar-val fix">54.2%</p></div></div></div>
+  </div>
+  <p style="font-size: 28px;">Exact class: 95% CI 7.6 to 15.7 for B0 against 19.1 to 30.5 for V1b; the intervals do not overlap. On all 2,562 PlantDoc photos: 10.1% to 18.7%. Lab accuracy cost: 99.4% to 97.4%.</p>
+  <aside>This is the headline. On real field photos the model never saw, exact-class accuracy goes from 11% to 25%, the right answer appears in the top five 62% of the time instead of 38%, and the crop is right more than half the time. The confidence intervals do not overlap, and the same holds on the full PlantDoc set of 2,562 photos. Be clear: 25% is still not usable on a farm. The claim is that the background shortcut explains a large share of the gap, not that the problem is solved.</aside>
+</section>

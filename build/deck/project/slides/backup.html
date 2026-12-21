@@ -1,0 +1,19 @@
+<section id="backup">
+  <h2>Appendix A: setup details</h2>
+  <div class="row" style="flex: 1;">
+    <div class="col">
+      <h3>Data</h3>
+      <p style="font-size: 26px;">PlantVillage colour images at 128 × 128, the authors' validation file list (43,444 / 10,861). PlantDoc: test split 236 photos; train split 2,326 after removing 16 near-duplicates of test photos (image hashing). 28 PlantDoc classes mapped to PlantVillage names.</p>
+      <h3>Measures</h3>
+      <p style="font-size: 26px;">Accuracy with 95% bootstrap intervals (2,000 resamples), macro-F1, top-5. Crop and disease scores add up the 38 class probabilities by crop or by disease.</p>
+    </div>
+    <div class="col">
+      <h3>Training</h3>
+      <p style="font-size: 26px;">Adam, learning rate 1e-3 for up to 6 epochs, early stopping on validation loss (patience 2, best weights kept), then 2 epochs at 1e-4. Batch 32, mixed precision, seed 42. About 11 minutes per epoch on a Colab T4.</p>
+      <h3>Not used</h3>
+      <p style="font-size: 26px;">PlantDoc photos are never used to pick a model or a setting. Only the fine-tuning experiment trains on PlantDoc's own train split.</p>
+    </div>
+  </div>
+  <p style="font-size: 24px; color: #555;">Repository: github.com/Codexgrey/mobres-lab-to-field (notebooks, results.json, figures, report, build scripts)</p>
+  <aside>Only for questions. All code is one Colab notebook that rebuilds every number in this deck from public data. It is in my GitHub repository with the results file and figures.</aside>
+</section>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Document Title</title>
+<style>
+  @font-face { font-family:'Lato'; src:url('lato-latin-300-normal.woff') format('woff'); font-weight:300; font-style:normal; }
+  @font-face { font-family:'Lato'; src:url('lato-latin-400-normal.woff') format('woff'); font-weight:400; font-style:normal; }
+  @font-face { font-family:'Lato'; src:url('lato-latin-700-normal.woff') format('woff'); font-weight:700; font-style:normal; }
+
+  @page { size: letter; margin: 68pt 68pt; }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family:'Lato', sans-serif;
+    font-size:11pt;
+    line-height:1.5;
+    color:#2c2c2c;
+    text-align:left;
+  }
+
+  /* ---- Title block ---- */
+  .doc-title { font-size:27pt; font-weight:700; color:#1a1a1a; line-height:1.2; }
+  .doc-subtitle { font-size:13.5pt; font-weight:300; color:#6a6a6a; margin-top:8pt; line-height:1.35; }
+  .doc-meta { font-size:9.5pt; font-weight:400; color:#6a6a6a; margin-top:8pt; line-height:1.3; }
+  hr.doc-rule { border:none; border-top:1pt solid #e5e5e5; margin-top:16pt; margin-bottom:28pt; }
+
+  /* ---- Section headers ---- */
+  h1.section {
+    font-size:15pt; font-weight:700; color:#2ecc71;
+    margin-top:34pt; margin-bottom:12pt; line-height:1.25;
+  }
+  h1.section:first-of-type { margin-top:0; }
+
+  h2.subsection {
+    font-size:12pt; font-weight:700; color:#1a1a1a;
+    margin-top:22pt; margin-bottom:9pt; line-height:1.25;
+  }
+
+  /* ---- Body copy ---- */
+  p { margin-bottom:12pt; }
+  p:last-child { margin-bottom:0; }
+  strong, b { font-weight:700; color:#1a1a1a; }
+  em, i { font-style:italic; }
+
+  ul, ol { margin-top:6pt; margin-bottom:12pt; padding-left:20pt; }
+  li { margin-bottom:7pt; }
+  li::marker { color:#2c2c2c; }
+  ul li { list-style-type: disc; }
+  ol li { list-style-type: decimal; }
+
+  .lead-note { font-size:10pt; font-style:italic; color:#6a6a6a; margin-top:4pt; }
+
+  /* ---- Tables ---- */
+  table { width:100%; border-collapse:collapse; margin-top:8pt; margin-bottom:16pt; }
+  th {
+    background:#174f2f; color:#ffffff; font-weight:700; font-size:10pt;
+    text-align:left; padding:8pt 10pt; border:0.5pt solid #174f2f;
+  }
+  td {
+    font-size:10pt; color:#2c2c2c; text-align:left;
+    padding:7pt 10pt; border:0.5pt solid #e5e5e5; vertical-align:top;
+  }
+  tr:nth-child(even) td { background:#edf8f1; }
+
+  /* ---- Closing note / footer paragraph ---- */
+  .doc-footnote {
+    font-size:9.5pt; font-style:italic; color:#6a6a6a;
+    margin-top:30pt; padding-top:14pt; border-top:1pt solid #e5e5e5;
+  }
+
+  code, .mono { font-family:'Courier New', monospace; font-size:9.5pt; background:#f5f5f5; padding:1pt 4pt; }
+  pre {
+    font-family:'Courier New', monospace; font-size:9.5pt; background:#f5f5f5;
+    padding:10pt 12pt; margin-top:6pt; margin-bottom:14pt; white-space:pre-wrap;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Title block -->
+  <div class="doc-title">Document Title</div>
+  <div class="doc-subtitle">One-line description of what this document is</div>
+  <div class="doc-meta">Version 1.0 · Month Year</div>
+  <hr class="doc-rule">
+
+  <!-- Sections -->
+  <h1 class="section">First Section</h1>
+  <p>Body copy goes here, set in Lato at 1.5 line height. Replace hyphen for any em dash you would otherwise reach for.</p>
+
+  <h1 class="section">Second Section</h1>
+  <p>More body copy.</p>
+  <ul>
+    <li><b>Bold lead-in term:</b> supporting detail in the same sentence.</li>
+    <li><b>Another term:</b> supporting detail.</li>
+  </ul>
+
+  <h1 class="section">A Section With a Table</h1>
+  <table>
+    <thead>
+      <tr><th>Column A</th><th>Column B</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Row 1</td><td>Value</td></tr>
+      <tr><td>Row 2</td><td>Value</td></tr>
+    </tbody>
+  </table>
+
+  <div class="doc-footnote">Closing note or disclaimer, set in small italic muted type.</div>
+
+</body>
+</html>

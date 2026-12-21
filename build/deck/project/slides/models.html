@@ -1,0 +1,13 @@
+<section id="models" style="gap: 32px;">
+  <h2>The models I trained</h2>
+  <table class="tbl">
+    <tr><th style="width: 130px;">Name</th><th>What changes</th><th style="width: 520px;">Why I trained it</th></tr>
+    <tr><td><b class="lab">B0</b></td><td>Nothing: the paper's Mob-Res, retrained with the paper's recipe on lab photos</td><td>The baseline every other model is compared with</td></tr>
+    <tr><td><b class="muted">V1a</b></td><td>B0 plus ordinary augmentation: zoom out, flips, brightness, contrast, colour, blur, noise</td><td>Control: is generic variety enough on its own?</td></tr>
+    <tr class="hl"><td><b class="fix">V1b</b></td><td>V1a plus the background swap: the leaf is cut out and placed on a new random background each time</td><td>My main improvement: remove the background shortcut</td></tr>
+    <tr><td><b class="field">V2</b></td><td>V1b plus two extra outputs: one names the crop, one names the disease</td><td>Can it give a useful partial answer? (RQ4)</td></tr>
+    <tr><td><b>FT</b></td><td>B0 or V1b, trained further on 25% or 100% of PlantDoc's field training photos, 3 seeds each</td><td>Do a few real field photos help, and do they add to the fix? (RQ3)</td></tr>
+  </table>
+  <p class="note">Same network (3.5 M parameters) and the same training schedule for B0, V1a, V1b and V2. Only the training photos or the outputs change. No field photos are used except in FT.</p>
+  <aside>Five names to remember. B0 is the paper, reproduced. V1a adds ordinary augmentation and nothing else, so it tells me whether any kind of variety would have helped. V1b adds the background swap on top: that is my main improvement. V2 adds two extra answers, crop and disease. FT takes a trained model and shows it some real field photos. Because each model changes only one thing from the one before, the differences between them tell me which ingredient caused the gain.</aside>
+</section>

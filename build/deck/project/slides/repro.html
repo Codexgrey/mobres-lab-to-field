@@ -1,0 +1,14 @@
+<section id="repro">
+  <h2>Reproduction: the lab number holds</h2>
+  <div class="row" style="flex: 1; align-items: center;">
+    <div class="col" style="gap: 12px;"><p class="big lab">99.47%</p><p class="lede">paper</p><p class="note">PlantVillage, reported</p></div>
+    <div class="col" style="gap: 12px;"><p class="big lab">99.45%</p><p class="lede">my retrain (B0)</p><p class="note">95% CI 99.30 to 99.59, 10,861 validation images, authors' split</p></div>
+    <div class="col" style="gap: 12px;"><p class="big lab">99.26%</p><p class="lede">released checkpoint</p><p class="note">authors' weights, my preprocessing</p></div>
+  </div>
+  <ul style="font-size: 28px;">
+    <li>Same architecture: 3,508,774 parameters, matches the authors' code</li>
+    <li>Same split, rebuilt exactly: 43,444 train / 10,861 validation</li>
+    <li>Shorter schedule (GPU budget): 6 epochs at 1e-3 with early stopping, then 2 at 1e-4, instead of 40</li>
+  </ul>
+  <aside>First job: check the paper's claim. I rebuilt the authors' train and validation split file for file, used their model code unchanged, and retrained it. 99.45% against their 99.47%, so the in-lab claim reproduces. Their released checkpoint scores 99.26% through my pipeline. One honest note: I trained for 8 epochs, not 40. Without the learning-rate drop the run stalled at 91%; with it, it matched the paper.</aside>
+</section>

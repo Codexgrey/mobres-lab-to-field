@@ -1,0 +1,12 @@
+<section id="res-bg" style="gap: 32px;">
+  <h2>Result: the background no longer decides</h2>
+  <div class="legend"><p class="chip chip-lab">Baseline B0</p><p class="chip chip-fix">Background swap V1b</p></div>
+  <div class="chart" style="flex: 1; justify-content: center; gap: 28px;">
+    <div class="bar"><p class="bar-label">Original lab board</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 99.5%;"></div></div><p class="bar-val lab">99.5%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 97.3%;"></div></div><p class="bar-val fix">97.3%</p></div></div></div>
+    <div class="bar"><p class="bar-label">Black</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 46.6%;"></div></div><p class="bar-val lab">46.6%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 80.8%;"></div></div><p class="bar-val fix">80.8%</p></div></div></div>
+    <div class="bar"><p class="bar-label">Random texture</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 40.8%;"></div></div><p class="bar-val lab">40.8%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 96.7%;"></div></div><p class="bar-val fix">96.7%</p></div></div></div>
+    <div class="bar"><p class="bar-label">Other leaves</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 64.9%;"></div></div><p class="bar-val lab">64.9%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 95.5%;"></div></div><p class="bar-val fix">95.5%</p></div></div></div>
+  </div>
+  <p class="note">Same 3,000 leaves for both models. Texture and clutter are the kinds of backgrounds V1b trained on; black is a background it never saw.</p>
+  <aside>On the same background test, the improved model barely cares what is behind the leaf: 97% on texture, 96% on clutter. To be fair, those are the kinds of backgrounds it trained on, so this test is partly in its favour. The black background is the cleaner check because V1b never saw it: 47% goes to 81%. The cost on the original lab images is two points, 99.5 to 97.3.</aside>
+</section>

@@ -1,0 +1,11 @@
+<section id="fix" style="gap: 28px;">
+  <h2>The improvement: make the background useless</h2>
+  <div class="row" style="flex: 1; align-items: stretch;">
+    <div class="card"><p class="kicker">1 · cut out</p><h3>Leaf mask</h3><p style="font-size: 28px;">From the segmented copy of PlantVillage, cleaned up. Usable for 95% of images.</p></div>
+    <div class="card"><p class="kicker">2 · swap</p><h3>New background</h3><p style="font-size: 28px;">Every batch: random texture, or other leaves as clutter. The lab board is kept only 15% of the time.</p></div>
+    <div class="card"><p class="kicker">3 · vary</p><h3>Field-like photo</h3><p style="font-size: 28px;">Zoom out so the leaf is smaller, flips, brightness, contrast, colour cast, blur, noise.</p></div>
+  </div>
+  <img src="/_blob/99ed772259f38e5c5e981950a197aed1" alt="Eight PlantVillage training leaves (top) and the same leaves after augmentation and background swap (bottom), now on colourful random backgrounds, zoomed, blurred or with noise" style="width: 1055px; height: 290px; object-fit: contain;">
+  <p class="note">Top: lab training photos. Bottom: what V1b trains on. No field photos; control V1a skips the swap.</p>
+  <aside>The fix follows from the diagnosis. If the model can use the background, it will, because in PlantVillage the background is a shortcut. So during training I cut each leaf out and paste it onto a different random background every time it is seen. Then the background carries no information, and the model has to use the leaf. This is domain randomisation, a known idea from robotics, applied here to plant photos. No field photos are used in training, so PlantDoc stays a fair test.</aside>
+</section>

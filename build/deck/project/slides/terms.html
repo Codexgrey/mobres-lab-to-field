@@ -1,0 +1,18 @@
+<section id="terms" style="gap: 32px;">
+  <h2>Key terms in plain words</h2>
+  <div class="gl" style="row-gap: 22px;">
+    <p class="gl-item"><span class="gl-term">Lab photos</span> · PlantVillage: one detached leaf on a plain board, even light. 54,305 photos, 38 classes</p>
+    <p class="gl-item"><span class="gl-term">Field photos</span> · PlantDoc: leaves on real plants with soil, hands, sky and other leaves behind them</p>
+    <p class="gl-item"><span class="gl-term">Class</span> · one crop-and-disease label, for example "Tomato, early blight". 38 in total</p>
+    <p class="gl-item"><span class="gl-term">Lab-to-field gap</span> · how much accuracy falls when a lab-trained model meets field photos</p>
+    <p class="gl-item"><span class="gl-term">Shortcut</span> · a cue that predicts the label in training but not in real life, like the board behind the leaf</p>
+    <p class="gl-item"><span class="gl-term">Leaf mask</span> · an outline of exactly which pixels are leaf, so the leaf can be cut out</p>
+    <p class="gl-item"><span class="gl-term">Augmentation</span> · random changes to training photos (flip, zoom, brightness, blur) so the model sees more variety</p>
+    <p class="gl-item"><span class="gl-term">Background swap</span> · my fix: cut the leaf out and paste it on a new random background every time</p>
+    <p class="gl-item"><span class="gl-term">Epoch</span> · one full pass of training over every training photo</p>
+    <p class="gl-item"><span class="gl-term">Ablation</span> · adding one ingredient at a time to see which one causes the gain</p>
+    <p class="gl-item"><span class="gl-term">Seed</span> · the starting number for training's randomness; a new seed gives a slightly different run</p>
+    <p class="gl-item"><span class="gl-term">Output head</span> · a final layer that gives one kind of answer; V2 adds a crop head and a disease head</p>
+  </div>
+  <aside>These are the ideas the talk depends on. The one to hold on to is a shortcut: something in the training photos that predicts the label but has nothing to do with the disease. In PlantVillage each class was photographed in its own sessions, so the board and lighting can give the answer away. My fix, the background swap, removes that shortcut.</aside>
+</section>

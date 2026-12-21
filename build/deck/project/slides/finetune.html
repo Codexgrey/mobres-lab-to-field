@@ -1,0 +1,11 @@
+<section id="finetune" style="gap: 30px;">
+  <h2>RQ3: add a few field photos, and the fixes stack</h2>
+  <div class="legend"><p class="chip chip-lab">Start from baseline B0</p><p class="chip chip-fix">Start from background swap V1b</p><p class="note" style="align-self: center;">PlantDoc test accuracy, mean of 3 seeds</p></div>
+  <div class="chart" style="flex: 1; justify-content: center; gap: 28px;">
+    <div class="bar"><p class="bar-label">No field photos</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 11.4%;"></div></div><p class="bar-val lab">11.4%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 24.6%;"></div></div><p class="bar-val fix">24.6%</p></div></div></div>
+    <div class="bar"><p class="bar-label">+ 581 field photos (25%)</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 17.0%;"></div></div><p class="bar-val lab">17.0%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 38.4%;"></div></div><p class="bar-val fix">38.4%</p></div></div></div>
+    <div class="bar"><p class="bar-label">+ 2,326 field photos (all)</p><div class="pair" style="flex: 1;"><div class="bar"><div class="track"><div class="fill-lab" style="width: 24.0%;"></div></div><p class="bar-val lab">24.0%</p></div><div class="bar"><div class="track"><div class="fill-fix" style="width: 47.3%;"></div></div><p class="bar-val fix">47.3%</p></div></div></div>
+  </div>
+  <p style="font-size: 28px;">V1b with a quarter of the field photos beats the baseline with all of them. Seed spread is 1 to 2 points. Fine-tuning on all field photos costs lab accuracy (PlantVillage falls to 63% from B0, 78% from V1b).</p>
+  <aside>Fine-tuning means continuing training on PlantDoc's own training photos, at a low learning rate, three times with different random seeds. Field photos help both models, but the background-swap model makes much better use of them: with only 581 field photos it reaches 38%, more than the baseline reaches with all 2,326. With all of them it reaches 47%. So the two fixes are complementary, not competing. The cost is forgetting: training only on field photos pulls lab accuracy down, more so from the baseline.</aside>
+</section>

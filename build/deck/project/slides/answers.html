@@ -1,0 +1,12 @@
+<section id="answers" style="gap: 28px;">
+  <h2>Conclusions: the four questions answered</h2>
+  <table class="tbl tbl-lg">
+    <tr><th style="width: 470px;">Question</th><th>Answer</th></tr>
+    <tr><td><b>RQ1</b> How big is the lab-to-field gap?</td><td><b>Very big.</b> 99.4% on lab photos falls to 11.4% on field photos (95% CI 7.6 to 15.7).</td></tr>
+    <tr><td><b>RQ2</b> Does the model rely on the background?</td><td><b>Yes.</b> Changing only the background halves lab accuracy (99.5% to 41 to 65%), and Grad-CAM puts only 57% of attention on a leaf that fills 45% of the image.</td></tr>
+    <tr class="hl"><td><b>RQ3</b> Which fix helps?</td><td><b>The background swap.</b> +8.7 points on all field photos (CI +7.1 to +10.3), with no field data. Plain augmentation: +1.1, not clearly above zero. Field photos stack on top: 47.3%.</td></tr>
+    <tr><td><b>RQ4</b> Are partial answers useful?</td><td><b>Yes, partly.</b> The crop is right 43% of the time against 19% for the exact class. The extra heads add little: the partial answers were already in the 38-class output.</td></tr>
+  </table>
+  <p style="font-size: 28px;">The paper's 99% is real in the lab, but it largely measures the lab setup. Removing the background shortcut more than doubles field accuracy.</p>
+  <aside>This is the summary in one slide, one answer per research question. The gap is large. The cause is to a large extent the background. The fix that works is the background swap, not generic augmentation, and it combines well with a small number of field photos. And partial answers are much more reliable than the exact class. The honest limit, on the next slide: 25 to 47 percent is still well short of a tool a farmer could rely on.</aside>
+</section>

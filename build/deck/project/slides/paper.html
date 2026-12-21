@@ -1,0 +1,26 @@
+<section id="paper">
+  <h2>The paper: Mob-Res (Scientific Reports, 2025)</h2>
+  <div class="row" style="flex: 1; align-items: stretch;">
+    <div class="col" style="flex: 1.15; justify-content: center; gap: 24px;">
+      <div class="card" style="flex: 0; background: #E9EEF5;">
+        <h3 class="lab">Path 1: residual blocks</h3>
+        <p style="font-size: 28px;">3 blocks, 64 → 128 → 256 filters, full 128 × 128 resolution</p>
+      </div>
+      <div class="card" style="flex: 0; background: #E9EEF5;">
+        <h3 class="lab">Path 2: MobileNetV2</h3>
+        <p style="font-size: 28px;">ImageNet weights, 4 × 4 × 1280 features</p>
+      </div>
+      <div class="card" style="flex: 0; background: #FFFFFF;">
+        <h3>Pool, concatenate, classify</h3>
+        <p style="font-size: 28px;">1,536 features → softmax over 38 crop-disease classes</p>
+      </div>
+    </div>
+    <div class="col" style="justify-content: center; gap: 36px;">
+      <div class="pair"><p class="big lab">99.47%</p><p class="note">reported accuracy on PlantVillage</p></div>
+      <div class="pair"><p class="mid">3.5 M</p><p class="note">parameters: small enough for a phone</p></div>
+      <div class="pair"><p class="mid">54,305</p><p class="note">lab photos, 14 crops, 38 classes</p></div>
+    </div>
+  </div>
+  <p class="note">Pal, Karmakar, Mukherjee, Chakrabarti. Sci Rep 15:30720 (2025), doi 10.1038/s41598-025-94083-1 · code: github.com/Chiranjit369/Mob-Res</p>
+  <aside>The model has two paths that look at the same image. A small residual network keeps fine detail; a pretrained MobileNetV2 brings general image features. Their pooled features are joined and fed to one 38-way classifier. The paper reports 99.47% on PlantVillage with only 3.5 million parameters, and pitches it for mobile use in farms. The authors released code and a trained checkpoint, which made reproduction possible.</aside>
+</section>

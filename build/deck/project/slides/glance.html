@@ -1,0 +1,15 @@
+<section id="glance" style="gap: 28px;">
+  <h2>Results at a glance</h2>
+  <table class="tbl tbl-lg">
+    <tr><th style="width: 320px;">Model</th><th>Lab photos</th><th>Field test (236)</th><th>All field (2,562)</th><th>Leaf on black</th><th>Attention on leaf</th></tr>
+    <tr><td><b class="lab">B0</b> paper's recipe</td><td>99.5%</td><td>11.4%</td><td>10.1%</td><td>46.6%</td><td>56.6%</td></tr>
+    <tr><td><b class="muted">V1a</b> + augmentation</td><td>98.8%</td><td>14.8%</td><td>11.2%</td><td>64.6%</td><td>58.8%</td></tr>
+    <tr class="hl"><td><b class="fix">V1b</b> + background swap</td><td>97.5%</td><td><b>24.6%</b></td><td><b>18.7%</b></td><td><b>80.8%</b></td><td>63.2%</td></tr>
+    <tr><td><b class="field">V2</b> + crop, disease heads</td><td>97.4%</td><td>23.7%</td><td>19.3%</td><td>84.2%</td><td>65.2%</td></tr>
+    <tr><td><b class="lab">FT</b> B0 + all field photos</td><td>63.4%</td><td>24.0%</td><td>(trained on)</td><td></td><td></td></tr>
+    <tr><td><b class="fix">FT</b> V1b + 25% field</td><td>92.4%</td><td>38.4%</td><td>(trained on)</td><td></td><td></td></tr>
+    <tr class="hl"><td><b class="fix">FT</b> V1b + all field photos</td><td>78.4%</td><td><b>47.3%</b></td><td>(trained on)</td><td></td><td></td></tr>
+  </table>
+  <p style="font-size: 26px;">Higher is better in every column. "Attention on leaf": share of Grad-CAM heat inside the leaf; the leaf fills 45.3% of the image, so 45% is what chance gives. FT rows are the mean of 3 seeds.</p>
+  <aside>Everything on one page. Read the field test column: the paper's model gets 11%, ordinary augmentation 15%, the background swap 25%, and the background swap plus all the field photos 47%. The lab column shows the price: each change costs a little lab accuracy, and fine-tuning on field photos costs a lot, because the model partly forgets the lab images. The leaf-on-black column shows the shortcut being removed: the swap model keeps 81% when only the background changes, against 47% for the baseline.</aside>
+</section>

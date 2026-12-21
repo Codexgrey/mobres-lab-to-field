@@ -1,0 +1,11 @@
+<section id="gradcam">
+  <h2>RQ2: where does the model look?</h2>
+  <p class="lede">Grad-CAM heat maps on 500 lab images: what share of the model's attention falls on the leaf?</p>
+  <div class="chart" style="flex: 1; justify-content: center;">
+    <div class="bar"><p class="bar-label">Leaf's share of the image</p><div class="track"><div class="fill-grey" style="width: 45.3%;"></div></div><p class="bar-val">45.3%</p></div>
+    <div class="bar"><p class="bar-label">Baseline B0 attention</p><div class="track"><div class="fill-lab" style="width: 56.6%;"></div></div><p class="bar-val lab">56.6%</p></div>
+    <div class="bar"><p class="bar-label">Background-swap V1b</p><div class="track"><div class="fill-fix" style="width: 63.2%;"></div></div><p class="bar-val fix">63.2%</p></div>
+  </div>
+  <p style="font-size: 28px;">If attention were spread evenly, 45% would land on the leaf. The baseline is only 11 points above that, so close to half of its attention sits on the background.</p>
+  <aside>Grad-CAM shows which pixels drive a prediction. I measured how much of that heat falls inside the leaf mask. The leaf covers 45% of the image on average, so a model that ignored the leaf entirely would still score about 45%. The baseline scores 57%: it uses the leaf, but not much more than chance would give. The improved model, which I introduce next, moves this to 63%. The paper itself noted that its saliency maps sometimes highlight the background; this puts a number on it.</aside>
+</section>
